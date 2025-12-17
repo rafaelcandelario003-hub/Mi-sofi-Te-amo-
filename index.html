@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Sofi 💜</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #c8a2c8, #e6ccff);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #4b1f5f;
+      text-align: center;
+      overflow: hidden;
+    }
+    .card {
+      position: relative;
+      z-index: 2;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 20px;
+      padding: 30px 25px;
+      max-width: 700px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+    h1 {
+      color: #7a1fa2;
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: 1.4rem;
+      color: #a020f0;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+    .hearts,
+    .animals {
+      font-size: 2rem;
+      margin: 15px 0;
+    }
+    .footer {
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: #6a3b7c;
+    }
+    /* Lluvia */
+    .rain {
+      position: fixed;
+      top: -10%;
+      font-size: 1.8rem;
+      animation: fall linear infinite;
+      z-index: 1;
+      opacity: 0.9;
+    }
+    @keyframes fall {
+      0% {
+        transform: translateY(0);
+      }
+      100% {
+        transform: translateY(120vh);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Lluvia de corazones, gatitos y perritos -->
+  <span class="rain" style="left:5%; animation-duration:9s;">❤️</span>
+  <span class="rain" style="left:12%; animation-duration:11s;">💜</span>
+  <span class="rain" style="left:20%; animation-duration:10s;">🐱</span>
+  <span class="rain" style="left:28%; animation-duration:12s;">🐶</span>
+  <span class="rain" style="left:36%; animation-duration:9s;">❤️</span>
+  <span class="rain" style="left:44%; animation-duration:11s;">💜</span>
+  <span class="rain" style="left:52%; animation-duration:10s;">🐱</span>
+  <span class="rain" style="left:60%; animation-duration:12s;">🐶</span>
+  <span class="rain" style="left:68%; animation-duration:9s;">❤️</span>
+  <span class="rain" style="left:76%; animation-duration:11s;">💜</span>
+  <span class="rain" style="left:84%; animation-duration:10s;">🐱</span>
+
+  <div class="card">
+    <h1>💜 Te amo mi Sofi 💜</h1>
+    <h2>Mi Sofi</h2>
+
+    <div class="hearts">❤️ 💜 ❤️ 💜</div>
+
+    <audio controls autoplay loop style="margin-top:15px;">
+      <source src="musica.mp3" type="audio/mpeg">
+      Tu navegador no soporta audio.
+    </audio>
+    <p style="font-size:0.9rem; color:#7a1fa2;">(Aquí puedes agregar una canción especial)</p>
+
+    <p>
+      Sofi, tú eres <strong>lo mejor que me ha pasado en la vida</strong>. me gustas mucho, mucho y me encantas tal y como eres.
+      Eres perfecta a tu manera, sin cambiar nada.
+    </p>
+
+    <p>
+      Me haces sentir vivo, en calma y con ilusión. Me gusta tu carácter, sé que a veces eres un poquito brava,
+      pero eso también habla de tu fuerza. Eres una gran persona, valiente y sensible, y quiero que recuerdes que
+      no estás sola y que cada paso que das para cuidarte es importante.
+    </p>
+
+    <p>
+      Quiero que sepas que <strong>no estás sola</strong>, que cuentas conmigo para cuidarte y apoyarte siempre.
+      Si quieres que vaya contigo, acompañándote <strong>al psicólogo</strong> y estando a tu lado, solo dímelo.
+    </p>
+
+    <p>
+      Cualquier cosa que pase, quiero que nunca olvides que <strong>te amo mucho</strong>. Eres el sol que ilumina mis días,
+      lo que quiero por el resto de mis días y la razón por la que sonrío.
+    </p>
+
+    <p>
+      Mi vida solo tiene sentido <strong>contigo</strong>. Eres más hermosa que cualquier obra de arte, <strong>preciosa tanto por dentro como por fuera</strong>. Me complementas, llenas mis días de luz y quiero que sepas que <strong>siempre me tienes para cuidarte y defenderte</strong>. Ojalá que podamos quedar juntos en el servicio.
+    </p>
+
+    
+
+    <div class="hearts">💜 ❤️ 💜 ❤️</div>
+
+    <div class="footer">Del hombre que es tu dueño y que más te ama 💜</div>
+  </div>
+</body>
+</html>
